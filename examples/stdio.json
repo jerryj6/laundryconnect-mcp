@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "laundry": {
+      "command": "node",
+      "args": ["/absolute/path/to/laundryconnect-mcp/src/index.js"]
+    }
+  }
+}

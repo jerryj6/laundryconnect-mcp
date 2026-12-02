@@ -1,6 +1,6 @@
 {
   "name": "laundryconnect-mcp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "description": "Unofficial read-only LaundryConnect MCP server",
@@ -12,11 +12,25 @@
     "start": "node src/index.js",
     "serve": "node src/server.js",
     "test": "node --test test/*.test.js",
-    "check": "npm test"
+    "check": "npm run format:check && npm test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "smoke:http": "node scripts/smoke-http.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.1",
     "express": "^5.2.1",
     "zod": "4.6.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jerryj6/laundryconnect-mcp.git"
+  },
+  "homepage": "https://github.com/jerryj6/laundryconnect-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/jerryj6/laundryconnect-mcp/issues"
+  },
+  "devDependencies": {
+    "prettier": "^3.9.9"
   }
 }

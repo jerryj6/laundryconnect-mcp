@@ -15,4 +15,27 @@ jobs:
           node-version: ${{ matrix.node }}
           cache: npm
       - run: npm ci --ignore-scripts
-      - run: npm test
+      - run: npm run check
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Build and start container
+        env:
+          MCP_AUTH_TOKEN: ci-token-at-least-32-characters-long
+        run: docker compose up --build --wait --wait-timeout 120
+      - name: Check MCP transport
+        env:
+          MCP_AUTH_TOKEN: ci-token-at-least-32-characters-long
+        run: npm run smoke:http
+      - name: Stop container
+        if: always()
+        env:
+          MCP_AUTH_TOKEN: ci-token-at-least-32-characters-long
+        run: docker compose down

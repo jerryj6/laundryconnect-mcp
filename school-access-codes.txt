@@ -1,0 +1,59 @@
+LaundryConnect school access codes
+Copied from the legacy local registry on 2026-12-02; values may be stale or incomplete.
+These are school gateway access codes, not user account passwords.
+Published intentionally; not guaranteed to work.
+
+umass	University of Massachusetts Amherst	minute
+northeastern	Northeastern University	Husky1
+dartmouth	Dartmouth College	DGreen
+bowdoin	Bowdoin College	BBears
+une	University of New England	Norman
+providence	Providence College	Friars
+landmark	Landmark College	Sharks
+colby	Colby College	Mules
+pace	Pace University	Pace
+middlebury	Middlebury College	Panther
+norwich	Norwich University	cadets, norwich
+manhattan	Manhattan University	Jasper, Jaspers
+scsu	Southern Connecticut State University	Owls
+wcsu	Western Connecticut State University	Wolves
+union	Union College	Union, Charger
+marist	Marist University	RedFox
+aic	American International College	AIC
+bulldogs	Bryant University	Bulldogs
+bluedevils	Central Connecticut State University	CCSU, Blue Devils
+crusaders	College of the Holy Cross	Crusaders
+uvm	University of Vermont	Catamounts
+hartford	University of Hartford	Howie1, Hawks
+unh	University of New Hampshire	UNHCAT
+endicott	Endicott College	Gulls
+manhattanville	Manhattanville University	Mville
+holyoke	Mount Holyoke College	Holyoke
+keene	Keene State College	Keene1
+husson	Husson University	Husson
+bridgeport	University of Bridgeport	Knight
+baypath	Bay Path University	baypath
+bennington	Bennington College	Rabbit
+wheaton	Wheaton College	Roary1
+suffolk	Suffolk University	Suffolk
+regis	Regis College	Ranger
+emerson	Emerson College	ECLion
+simmons	Simmons University	Simmons
+emmawillard	Emma Willard School	EmmaW
+salveregina	Salve Regina University	Salve1
+thomascollege	Thomas College	Thomas
+usaintjoseph	University of Saint Joseph	StJoes
+vermontacademy	Vermont Academy	Wildcat
+mainefortkent	University of Maine at Fort Kent	MaineK
+mainefarmington	University of Maine Farmington	MaineF
+mainemachias	University of Maine at Machias	MaineM
+mainesouthern	University of Southern Maine	MaineS
+maineorono	University of Maine	MaineO
+mcphsworcester	Massachusetts College of Pharmacy and Health Sciences	Cardinal
+mountsaintvincent	University of Mount Saint Vincent	UMSVNY
+mainepresqueisle	University of Maine at Presque Isle	MaineP
+walnuthill	Walnut Hill School for the Arts	WalnutHill
+saintjoesme	Saint Joseph's College of Maine	SaintJ
+hellenic	Hellenic College Holy Cross	Hellenic
+stmichaels	Saint Michael's College	Knights
+thorntonacademy	Thornton Academy	Thorton
