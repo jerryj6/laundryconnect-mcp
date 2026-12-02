@@ -1,0 +1,272 @@
+[
+  {
+    "id": "umass",
+    "name": "University of Massachusetts Amherst",
+    "shortName": "UMass"
+  },
+  {
+    "id": "northeastern",
+    "name": "Northeastern University",
+    "shortName": "NEU"
+  },
+  {
+    "id": "dartmouth",
+    "name": "Dartmouth College",
+    "shortName": "Dartmouth"
+  },
+  {
+    "id": "bowdoin",
+    "name": "Bowdoin College",
+    "shortName": "Bowdoin"
+  },
+  {
+    "id": "une",
+    "name": "University of New England",
+    "shortName": "UNE"
+  },
+  {
+    "id": "providence",
+    "name": "Providence College",
+    "shortName": "Providence College"
+  },
+  {
+    "id": "landmark",
+    "name": "Landmark College",
+    "shortName": "Landmark"
+  },
+  {
+    "id": "colby",
+    "name": "Colby College",
+    "shortName": "Colby"
+  },
+  {
+    "id": "pace",
+    "name": "Pace University",
+    "shortName": "Pace"
+  },
+  {
+    "id": "middlebury",
+    "name": "Middlebury College",
+    "shortName": "Middlebury"
+  },
+  {
+    "id": "norwich",
+    "name": "Norwich University",
+    "shortName": "Norwich"
+  },
+  {
+    "id": "manhattan",
+    "name": "Manhattan University",
+    "shortName": "Manhattan"
+  },
+  {
+    "id": "scsu",
+    "name": "Southern Connecticut State University",
+    "shortName": "SCSU"
+  },
+  {
+    "id": "wcsu",
+    "name": "Western Connecticut State University",
+    "shortName": "WCSU"
+  },
+  {
+    "id": "union",
+    "name": "Union College",
+    "shortName": "Union"
+  },
+  {
+    "id": "marist",
+    "name": "Marist University",
+    "shortName": "Marist"
+  },
+  {
+    "id": "aic",
+    "name": "American International College",
+    "shortName": "AIC"
+  },
+  {
+    "id": "bulldogs",
+    "name": "Bryant University",
+    "shortName": "Bryant"
+  },
+  {
+    "id": "bluedevils",
+    "name": "Central Connecticut State University",
+    "shortName": "CCSU"
+  },
+  {
+    "id": "crusaders",
+    "name": "College of the Holy Cross",
+    "shortName": "Holy Cross"
+  },
+  {
+    "id": "uvm",
+    "name": "University of Vermont",
+    "shortName": "UVM"
+  },
+  {
+    "id": "hartford",
+    "name": "University of Hartford",
+    "shortName": "University of Hartford"
+  },
+  {
+    "id": "unh",
+    "name": "University of New Hampshire",
+    "shortName": "UNH"
+  },
+  {
+    "id": "endicott",
+    "name": "Endicott College",
+    "shortName": "Endicott"
+  },
+  {
+    "id": "manhattanville",
+    "name": "Manhattanville University",
+    "shortName": "Manhattanville"
+  },
+  {
+    "id": "holyoke",
+    "name": "Mount Holyoke College",
+    "shortName": "Mount Holyoke"
+  },
+  {
+    "id": "keene",
+    "name": "Keene State College",
+    "shortName": "Keene State"
+  },
+  {
+    "id": "husson",
+    "name": "Husson University",
+    "shortName": "Husson"
+  },
+  {
+    "id": "bridgeport",
+    "name": "University of Bridgeport",
+    "shortName": "Bridgeport"
+  },
+  {
+    "id": "baypath",
+    "name": "Bay Path University",
+    "shortName": "Bay Path"
+  },
+  {
+    "id": "bennington",
+    "name": "Bennington College",
+    "shortName": "Bennington"
+  },
+  {
+    "id": "wheaton",
+    "name": "Wheaton College",
+    "shortName": "Wheaton"
+  },
+  {
+    "id": "suffolk",
+    "name": "Suffolk University",
+    "shortName": "Suffolk"
+  },
+  {
+    "id": "regis",
+    "name": "Regis College",
+    "shortName": "Regis"
+  },
+  {
+    "id": "emerson",
+    "name": "Emerson College",
+    "shortName": "Emerson"
+  },
+  {
+    "id": "simmons",
+    "name": "Simmons University",
+    "shortName": "Simmons"
+  },
+  {
+    "id": "emmawillard",
+    "name": "Emma Willard School",
+    "shortName": "Emma Willard"
+  },
+  {
+    "id": "salveregina",
+    "name": "Salve Regina University",
+    "shortName": "Salve Regina"
+  },
+  {
+    "id": "thomascollege",
+    "name": "Thomas College",
+    "shortName": "Thomas"
+  },
+  {
+    "id": "usaintjoseph",
+    "name": "University of Saint Joseph",
+    "shortName": "USJ"
+  },
+  {
+    "id": "vermontacademy",
+    "name": "Vermont Academy",
+    "shortName": "Vermont Academy"
+  },
+  {
+    "id": "mainefortkent",
+    "name": "University of Maine at Fort Kent",
+    "shortName": "UMFK"
+  },
+  {
+    "id": "mainefarmington",
+    "name": "University of Maine Farmington",
+    "shortName": "UMF"
+  },
+  {
+    "id": "mainemachias",
+    "name": "University of Maine at Machias",
+    "shortName": "UMM"
+  },
+  {
+    "id": "mainesouthern",
+    "name": "University of Southern Maine",
+    "shortName": "USM"
+  },
+  {
+    "id": "maineorono",
+    "name": "University of Maine",
+    "shortName": "UMaine Orono"
+  },
+  {
+    "id": "mcphsworcester",
+    "name": "Massachusetts College of Pharmacy and Health Sciences",
+    "shortName": "MCPHS Worcester & Boston"
+  },
+  {
+    "id": "mountsaintvincent",
+    "name": "University of Mount Saint Vincent",
+    "shortName": "UMSV"
+  },
+  {
+    "id": "mainepresqueisle",
+    "name": "University of Maine at Presque Isle",
+    "shortName": "UMPI"
+  },
+  {
+    "id": "walnuthill",
+    "name": "Walnut Hill School for the Arts",
+    "shortName": "Walnut Hill"
+  },
+  {
+    "id": "saintjoesme",
+    "name": "Saint Joseph's College of Maine",
+    "shortName": "SJC Maine"
+  },
+  {
+    "id": "hellenic",
+    "name": "Hellenic College Holy Cross",
+    "shortName": "Hellenic"
+  },
+  {
+    "id": "stmichaels",
+    "name": "Saint Michael's College",
+    "shortName": "SMC"
+  },
+  {
+    "id": "thorntonacademy",
+    "name": "Thornton Academy",
+    "shortName": "Thornton Academy"
+  }
+]

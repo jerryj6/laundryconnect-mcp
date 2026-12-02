@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: laundryconnect-mcp
+    runtime: node
+    plan: free
+    autoDeployTrigger: off
+    buildCommand: npm ci --ignore-scripts
+    startCommand: npm run serve
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: HOST
+        value: "0.0.0.0"
+      - key: MCP_AUTH_TOKEN
+        generateValue: true
