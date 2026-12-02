@@ -1,1 +1,22 @@
-{"name":"laundryconnect-mcp","version":"1.0.0","private":true,"type":"module","description":"Unofficial read-only LaundryConnect MCP server","license":"MIT","engines":{"node":">=22"},"scripts":{"start":"node src/index.js","serve":"node src/server.js","test":"node --test test/*.test.js","check":"npm test"},"dependencies":{"@modelcontextprotocol/sdk":"1.32.1","express":"^5.2.1","zod":"4.6.7"}}
+{
+  "name": "laundryconnect-mcp",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Unofficial read-only LaundryConnect MCP server",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "serve": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "check": "npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "express": "^5.2.1",
+    "zod": "4.6.7"
+  }
+}

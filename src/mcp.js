@@ -1,11 +1,13 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 export function createServer(api) {
-  const server = new McpServer({name:'laundryconnect-mcp',version:'1.0.0'});
-  const result = async fn => { try { return {content:[{type:'text',text:JSON.stringify(await fn(),null,2)}]}; } catch(e) { return {isError:true,content:[{type:'text',text:e instanceof Error ? e.message : 'Request failed.'}]}; } };
-  const id = z.string().min(1).max(80).regex(/^[a-z0-9_-]+$/i);
-  server.registerTool('list_schools',{description:'List known LaundryConnect schools, optionally filtered by name or ID.',inputSchema:{query:z.string().max(100).optional()}},({query})=>result(()=>api.listSchools(query)));
-  server.registerTool('list_halls',{description:'List laundry rooms at a school. Use the ID from list_schools.',inputSchema:{school_id:id}},({school_id})=>result(()=>api.listRooms(school_id)));
-  server.registerTool('get_room_status',{description:'Get upstream machine states and counts. Check each receivedAt timestamp for freshness.',inputSchema:{school_id:id,room_id:id}},({school_id,room_id})=>result(()=>api.roomStatus(school_id,room_id)));
+  const server=new McpServer({name:'laundryconnect-mcp',version:'1.1.0'},{instructions:'Start with list_schools, then list_halls. Use get_room_status for machine details or compare_rooms for a small set of rooms. Treat upstream status and timestamps as reports, never guaranteed physical availability. Historical best times are not available.'});
+  const result=async fn=>{try {const value=await fn(); return {content:[{type:'text',text:JSON.stringify(value,null,2)}],structuredContent:value};} catch(e) {return {isError:true,content:[{type:'text',text:e instanceof Error?e.message:'Request failed.'}]};}};
+  const id=z.string().min(1).max(80).regex(/^[a-z0-9_-]+$/i);
+  const annotations={readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:true};
+  server.registerTool('list_schools',{description:'Search known schools by name, abbreviation, or ID. Directory is a snapshot, not necessarily exhaustive.',annotations,inputSchema:{query:z.string().max(100).optional()}},({query})=>result(()=>api.listSchools(query)));
+  server.registerTool('list_halls',{description:'Find laundry rooms for a school by optional partial name or ID. Multiple rooms can exist in a hall.',annotations,inputSchema:{school_id:id,query:z.string().max(100).optional()}},({school_id,query})=>result(()=>api.listRooms(school_id,query)));
+  server.registerTool('get_room_status',{description:'Get each machine, status, remaining time, timestamps, and current counts. Reported availability may be stale; complete does not guarantee an empty machine.',annotations,inputSchema:{school_id:id,room_id:id}},({school_id,room_id})=>result(()=>api.roomStatus(school_id,room_id)));
+  server.registerTool('compare_rooms',{description:'Compare current reported machine counts and freshness in 2 to 5 rooms at one school. Individual room errors are returned alongside successful results.',annotations,inputSchema:{school_id:id,room_ids:z.array(id).min(2).max(5)}},({school_id,room_ids})=>result(()=>api.compareRooms(school_id,room_ids)));
   return server;
 }

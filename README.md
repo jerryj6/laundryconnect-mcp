@@ -5,10 +5,11 @@ An unofficial, read-only [Model Context Protocol](https://modelcontextprotocol.i
 | Tool | Purpose |
 | --- | --- |
 | `list_schools` | Search a bundled directory of 54 known schools. |
-| `list_halls` | Get a school's current upstream room list. |
+| `list_halls` | Search a school's current upstream room list by name or ID. |
 | `get_room_status` | Get machine states, remaining seconds, reported timestamps, and current counts by status. |
+| `compare_rooms` | Compare up to five rooms, with per-room errors and freshness details. |
 
-The directory is a snapshot and may miss new or renamed schools. Upstream may change or require school authentication; this server does not bypass access controls or include school passcodes. Errors are reported rather than treated as empty rooms. Machine timestamps can be stale even when the request succeeds. A completed cycle does not prove a machine is physically available. Counts are current state summaries, not historical trends or predictions.
+The directory is a snapshot and may miss new or renamed schools. Upstream may change or require school authentication; provide your own access code as described below when required; the repository includes no passcodes. Errors are reported rather than treated as empty rooms. Machine timestamps can be stale even when the request succeeds. A completed cycle does not prove a machine is physically available. Counts are current state summaries, not historical trends or predictions.
 
 ## Run locally
 
@@ -25,6 +26,12 @@ Example MCP client configuration:
 ```json
 {"mcpServers":{"laundry":{"command":"node","args":["/absolute/path/to/laundryconnect-mcp/src/index.js"]}}}
 ```
+
+## School access
+
+Many endpoints work without a code. If the upstream responds with HTTP 401 or 403, the server can use a school code you are authorized to use. Set `LAUNDRY_SCHOOL_CODES` to a JSON object, for example `{"umass":"YOUR_CODE"}` in the server environment (or in your MCP client’s `env` object). Codes and session cookies stay on the server and are never returned by tools. Do not commit codes to your repository or share an instance with an untrusted party. Codes are sent only to LaundryConnect when authentication is required. Upstream authentication or endpoints may change.
+
+Results include structured JSON and text for MCP clients, read-only annotations, explicit errors, and upstream timestamps. Status categories are interpretations of upstream labels, not promises of physical availability; unknown states remain unknown. `remainingSeconds` is the upstream value at fetch time and is not a live countdown. Room comparisons fetch at most five rooms and preserve errors instead of hiding them.
 
 ## Deploy your own
 
@@ -47,6 +54,6 @@ The original private collector's historical database is separate and is not requ
 
 ## Development
 
-`npm test` runs local mocked API and authenticated MCP HTTP tests. It does not verify live upstream availability.
+`npm test` runs local mocked API, school authentication, and authenticated MCP HTTP tests. It does not verify live upstream availability.
 
 MIT license; see [LICENSE](LICENSE).

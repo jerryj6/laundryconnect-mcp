@@ -5,5 +5,6 @@ services:
       - "127.0.0.1:3000:3000"
     environment:
       MCP_AUTH_TOKEN: ${MCP_AUTH_TOKEN:?Set MCP_AUTH_TOKEN to at least 32 characters}
+      LAUNDRY_SCHOOL_CODES: ${LAUNDRY_SCHOOL_CODES:-}
       MCP_ALLOWED_ORIGINS: ${MCP_ALLOWED_ORIGINS:-}
     restart: unless-stopped
